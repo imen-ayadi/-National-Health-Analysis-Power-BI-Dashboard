@@ -126,10 +126,14 @@ National_Health_Analysis/
 <!-- Add your screenshots here -->
 | Page | Preview |
 |---|---|
-| Hospital Overview | *(screenshot)* |
-| Patient Demographics | *(screenshot)* |
-| Admissions Analysis | *(screenshot)* |
-| Medical Conditions | *(screenshot)* |
+| Hospital Overview | *<img width="639" height="363" alt="Screenshot_133" src="https://github.com/user-attachments/assets/64f46812-0152-4048-885b-e1db9b81b389" />
+* |
+| Patient Demographics | *<img width="629" height="358" alt="Screenshot_2" src="https://github.com/user-attachments/assets/e4ce0835-49fd-4b61-b164-a93bf1195b70" />
+* |
+| Admissions Analysis | *<img width="516" height="288" alt="Screenshot_3" src="https://github.com/user-attachments/assets/786dc497-ae6c-4b8b-9f65-650d6ef91eb7" />
+* |
+| Medical Conditions | *<img width="639" height="363" alt="Screenshot_133" src="https://github.com/user-attachments/assets/59ad838c-8cbd-4168-abbb-5ccc4caa68d1" />
+* |
 | Billing & Insurance | *(screenshot)* |
 
 ---
